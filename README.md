@@ -1,3 +1,4 @@
+<img width="372" height="304" alt="shadowguys" src="https://github.com/user-attachments/assets/a97047ed-84e3-4632-bb92-e7e3f5d0d8b5" />
 
 ***Hyperrrr** / hyper\_linkz / hyper\_link\_blocked / **dr. hyperville** / whatever you wanna call me…?*
 
