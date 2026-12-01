@@ -15,7 +15,7 @@
 &nbsp;
 
 
-<img width="156" height="156" alt="my-tenna-gif-collection-v0-h9w9d1i28baf1" src="https://github.com/user-attachments/assets/479c649b-ecb3-4fd6-bdd1-d45d7f7e1473" />
+<img width="106" height="106" alt="my-tenna-gif-collection-v0-h9w9d1i28baf1" src="https://github.com/user-attachments/assets/479c649b-ecb3-4fd6-bdd1-d45d7f7e1473" />
 
 
 *\* Fresh from the juice\! Fresh from the juice\!*
