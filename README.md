@@ -1,8 +1,10 @@
-<img width="172" height="140" alt="shadowguys" src="https://github.com/user-attachments/assets/a97047ed-84e3-4632-bb92-e7e3f5d0d8b5" />
 <div align="center">
+  
+  <img width="172" height="140" alt="shadowguys" src="https://github.com/user-attachments/assets/a97047ed-84e3-4632-bb92-e7e3f5d0d8b5" />
+
 ***Hyperrrr** / hyper\_linkz / hyper\_link\_blocked / **dr. hyperville** / whatever you wanna call me…?*
 
-*Tenna’s \#99999 fan![][image2]*
+*Tenna’s \#99999 fan
 
 *retro game enjoyer*
 
