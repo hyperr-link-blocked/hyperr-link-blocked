@@ -1,9 +1,17 @@
+```diff
+- Text in red
++ Text in green
+! Text in orange
+# Text in gray
+@@ Text in purple @@
+```
+
 <div align="center">
 
   
   <img width="172" alt="shadowguys" src="https://github.com/user-attachments/assets/a97047ed-84e3-4632-bb92-e7e3f5d0d8b5" />
 
-***Hyperrrr** / hyper\_linkz / hyper\_link\_blocked / **Dr. Hyperville** / whatever you wanna call me…?*
+- ***Hyperrrr** / hyper\_linkz / hyper\_link\_blocked / **Dr. Hyperville** / whatever you wanna call me…?*
 
 *Tenna’s \#99999 fan*
 
