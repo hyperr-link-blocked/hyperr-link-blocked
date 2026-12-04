@@ -5,7 +5,7 @@
 
 ***Hyperrrr** / hyper\_linkz / hyper\_link\_blocked / **Dr. Hyperville** / whatever you wanna call me…?*
 
-*Tenna’s \#99999 fan*
+*Tenna’s \#99999th fan*
 
 
 *retro game enjoyer*
